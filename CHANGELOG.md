@@ -88,6 +88,15 @@ All notable AUVC changes will be documented here using Semantic Versioning.
 - The API server for overlays listens on this PC only (`127.0.0.1:42069`).
   It answers without a login with game state and player names, and it was bound
   to every network interface.
+- The bot is built with Go 1.27.4 instead of 1.27.2 and uses
+  `gorilla/websocket` from its main branch
+  ([#210](https://github.com/Tabsi1998/Among-Us-Voice-Controller-AUVC/issues/210)).
+  `govulncheck` reported GO-2026-6809 (`crypto/x509`) and GO-2026-6859
+  (`net/http`) in the standard library, fixed in 1.27.4, and GO-2026-6278 in
+  `gorilla/websocket` v1.5.3, a weak random source for the WebSocket mask key.
+  That fix has no release after v1.5.3 yet, so the bot pins the main-branch
+  commit `e064f32e3674`; it moves back to a tagged version once one exists.
+  The module directive, the CI pin and the development notes move together.
 - The bot is built with Go 1.27.2 instead of 1.27.1
   ([#195](https://github.com/Tabsi1998/Among-Us-Voice-Controller-AUVC/issues/195)).
   `govulncheck` reported nine advisories in the Go standard library that the bot
