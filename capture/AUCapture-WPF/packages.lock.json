@@ -173,7 +173,8 @@
       "auvc.transport": {
         "type": "Project",
         "dependencies": {
-          "AUVC.Protocol": "[1.0.0, )"
+          "AUVC.Protocol": "[1.0.0, )",
+          "System.Security.Cryptography.ProtectedData": "[11.0.1, )"
         }
       }
     }

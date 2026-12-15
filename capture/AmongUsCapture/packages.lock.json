@@ -93,7 +93,7 @@
         "type": "Project",
         "dependencies": {
           "AUVC.Protocol": "[1.0.0, )",
-          "System.Security.Cryptography.ProtectedData": "[10.0.16, )"
+          "System.Security.Cryptography.ProtectedData": "[11.0.1, )"
         }
       }
     }
