@@ -88,6 +88,14 @@ All notable AUVC changes will be documented here using Semantic Versioning.
 - The API server for overlays listens on this PC only (`127.0.0.1:42069`).
   It answers without a login with game state and player names, and it was bound
   to every network interface.
+- The bot is built with Go 1.27.5 instead of 1.27.4 and uses
+  `golang.org/x/net` v0.64.0 instead of v0.58.0
+  ([#215](https://github.com/Tabsi1998/Among-Us-Voice-Controller-AUVC/issues/215)).
+  `govulncheck` reported GO-2026-7038 (`encoding/json`) and GO-2026-7049
+  (`net/http` behind an HTTPS proxy) in the standard library, and GO-2026-7051
+  (IDNA) and GO-2026-7052 (`ReverseProxy` trailers) in both the standard
+  library and `golang.org/x/net`. Go 1.27.5 and `golang.org/x/net` v0.64.0 fix
+  all four; `golang.org/x/crypto` and `golang.org/x/sys` move up with it.
 - The bot is built with Go 1.27.4 instead of 1.27.2 and uses
   `gorilla/websocket` from its main branch
   ([#210](https://github.com/Tabsi1998/Among-Us-Voice-Controller-AUVC/issues/210)).
