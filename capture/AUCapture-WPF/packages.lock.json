@@ -71,9 +71,9 @@
       },
       "SharedMemory": {
         "type": "Direct",
-        "requested": "[2.4.0, )",
-        "resolved": "2.4.0",
-        "contentHash": "K9mAcxHPIVdzfUjAozCzMfBmseBMLkuOXsYie5KimLDV8vURrC7Eex0W8ZyDHrixEzAT/Eujvk1Qw94EF9TWzQ=="
+        "requested": "[2.5.0, )",
+        "resolved": "2.5.0",
+        "contentHash": "fqoWGa5Sqt55Jfv7rqPHpy1g9TYO0U42tqeWJERdeMqb0bL0HDaS2+n+KIH2l5T0MLDjMrlAqVaXcL83TsHqvg=="
       },
       "WpfScreenHelper": {
         "type": "Direct",
